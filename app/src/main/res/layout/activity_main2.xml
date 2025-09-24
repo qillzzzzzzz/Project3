@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textReceived"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pesan yang diterima:"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/editReply"
+        android:layout_below="@id/textReceived"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tulis balasan. . . "/>
+    <Button
+        android:id="@+id/buttonReply"
+        android:layout_below="@id/editReply"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Kirim Balasan"/>
+
+</RelativeLayout>
